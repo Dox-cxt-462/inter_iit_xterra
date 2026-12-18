@@ -1,0 +1,408 @@
+schema_version: 2
+joint_names:
+- FL_hip_joint
+- FL_thigh_joint
+- FL_calf_joint
+- FL_wheel_joint
+- FR_hip_joint
+- FR_thigh_joint
+- FR_calf_joint
+- FR_wheel_joint
+- RL_hip_joint
+- RL_thigh_joint
+- RL_calf_joint
+- RL_wheel_joint
+- RR_hip_joint
+- RR_thigh_joint
+- RR_calf_joint
+- RR_wheel_joint
+action_joint_order:
+- FL_hip_joint
+- FL_thigh_joint
+- FL_calf_joint
+- FL_wheel_joint
+- FR_hip_joint
+- FR_thigh_joint
+- FR_calf_joint
+- FR_wheel_joint
+- RL_hip_joint
+- RL_thigh_joint
+- RL_calf_joint
+- RL_wheel_joint
+- RR_hip_joint
+- RR_thigh_joint
+- RR_calf_joint
+- RR_wheel_joint
+actions:
+  Pos_FL:
+    kind: position
+    joint_names:
+    - FL_hip_joint
+    - FL_thigh_joint
+    - FL_calf_joint
+    scale:
+    - 0.125
+    - 0.25
+    - 0.25
+    use_default_offset: true
+  Vel_FL:
+    kind: velocity
+    joint_names:
+    - FL_wheel_joint
+    scale:
+    - 5.0
+    use_default_offset: true
+    clip:
+      FL_wheel_joint:
+      - -45.0
+      - 45.0
+  Pos_FR:
+    kind: position
+    joint_names:
+    - FR_hip_joint
+    - FR_thigh_joint
+    - FR_calf_joint
+    scale:
+    - 0.125
+    - 0.25
+    - 0.25
+    use_default_offset: true
+  Vel_FR:
+    kind: velocity
+    joint_names:
+    - FR_wheel_joint
+    scale:
+    - 5.0
+    use_default_offset: true
+    clip:
+      FR_wheel_joint:
+      - -45.0
+      - 45.0
+  Pos_RL:
+    kind: position
+    joint_names:
+    - RL_hip_joint
+    - RL_thigh_joint
+    - RL_calf_joint
+    scale:
+    - 0.125
+    - 0.25
+    - 0.25
+    use_default_offset: true
+  Vel_RL:
+    kind: velocity
+    joint_names:
+    - RL_wheel_joint
+    scale:
+    - 5.0
+    use_default_offset: true
+    clip:
+      RL_wheel_joint:
+      - -45.0
+      - 45.0
+  Pos_RR:
+    kind: position
+    joint_names:
+    - RR_hip_joint
+    - RR_thigh_joint
+    - RR_calf_joint
+    scale:
+    - 0.125
+    - 0.25
+    - 0.25
+    use_default_offset: true
+  Vel_RR:
+    kind: velocity
+    joint_names:
+    - RR_wheel_joint
+    scale:
+    - 5.0
+    use_default_offset: true
+    clip:
+      RR_wheel_joint:
+      - -45.0
+      - 45.0
+default_joint_pos:
+- 0.0
+- 0.6499999761581421
+- -1.440000057220459
+- 0.0
+- 0.0
+- 0.6499999761581421
+- -1.440000057220459
+- 0.0
+- 0.0
+- 0.8700000047683716
+- -1.3752800226211548
+- 0.0
+- 0.0
+- 0.8700000047683716
+- -1.3752800226211548
+- 0.0
+init_pos_z: 0.45
+stiffness:
+- 40.0
+- 40.0
+- 40.0
+- 0.0
+- 40.0
+- 40.0
+- 40.0
+- 0.0
+- 40.0
+- 40.0
+- 40.0
+- 0.0
+- 40.0
+- 40.0
+- 40.0
+- 0.0
+damping:
+- 1.0
+- 1.0
+- 1.0
+- 0.5
+- 1.0
+- 1.0
+- 1.0
+- 0.5
+- 1.0
+- 1.0
+- 1.0
+- 0.5
+- 1.0
+- 1.0
+- 1.0
+- 0.5
+effort_limit:
+- 38.71
+- 38.71
+- 77.42
+- 14.0
+- 38.71
+- 38.71
+- 77.42
+- 14.0
+- 38.71
+- 38.71
+- 77.42
+- 14.0
+- 38.71
+- 38.71
+- 77.42
+- 14.0
+actuator:
+  kind:
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  - dc_motor
+  saturation_effort:
+  - 65.42165280015556
+  - 65.42165280015556
+  - 130.8433056003111
+  - 14.0
+  - 65.42165280015556
+  - 65.42165280015556
+  - 130.8433056003111
+  - 14.0
+  - 65.42165280015556
+  - 65.42165280015556
+  - 130.8433056003111
+  - 14.0
+  - 65.42165280015556
+  - 65.42165280015556
+  - 130.8433056003111
+  - 14.0
+  velocity_limit:
+  - 24.3353
+  - 24.3353
+  - 12.16765
+  - 45.0
+  - 24.3353
+  - 24.3353
+  - 12.16765
+  - 45.0
+  - 24.3353
+  - 24.3353
+  - 12.16765
+  - 45.0
+  - 24.3353
+  - 24.3353
+  - 12.16765
+  - 45.0
+  brake_knee_frac:
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  - 0.25
+  brake_min_frac:
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  drive_curve:
+  - quadratic
+  - quadratic
+  - quadratic
+  - dc_line
+  - quadratic
+  - quadratic
+  - quadratic
+  - dc_line
+  - quadratic
+  - quadratic
+  - quadratic
+  - dc_line
+  - quadratic
+  - quadratic
+  - quadratic
+  - dc_line
+observations:
+- name: velocity_commands
+  func: generated_commands
+  clip:
+  - -100.0
+  - 100.0
+  params:
+    command_name: twist
+- name: base_ang_vel
+  func: builtin_sensor
+  scale: 0.25
+  clip:
+  - -100.0
+  - 100.0
+  noise:
+    type: UniformNoiseCfg
+    n_min: -0.2
+    n_max: 0.2
+  params:
+    sensor_name: robot/imu_ang_vel
+- name: projected_gravity
+  func: projected_gravity
+  clip:
+  - -100.0
+  - 100.0
+  noise:
+    type: UniformNoiseCfg
+    n_min: -0.05
+    n_max: 0.05
+- name: joint_pos_rel
+  func: joint_pos_rel_without_wheel
+  clip:
+  - -100.0
+  - 100.0
+  noise:
+    type: UniformNoiseCfg
+    n_min: -0.01
+    n_max: 0.01
+  params:
+    biased: true
+- name: joint_vel_rel
+  func: joint_vel_rel
+  scale: 0.05
+  clip:
+  - -100.0
+  - 100.0
+  noise:
+    type: UniformNoiseCfg
+    n_min: -0.5
+    n_max: 0.5
+- name: last_action
+  func: last_action
+  clip:
+  - -100.0
+  - 100.0
+- name: pose_commands
+  func: generated_commands
+  clip:
+  - -100.0
+  - 100.0
+  params:
+    command_name: base_pose
+policy_dt: 0.02
+decimation: 4
+sim_dt: 0.005
+history_size: 1
+history_length: 0
+history_layout: term_major_oldest_first
+history_backfill_first_frame: true
+num_one_step_obs: 60
+policy_input_dim: 60
+policy_output_dim: 16
+raw_action_clip: 100.0
+pose_command:
+  nominal_height: 0.44049
+  height_range:
+  - -0.3
+  - 0.05
+  pitch_range:
+  - -0.3
+  - 0.3
+  roll_range:
+  - -0.2
+  - 0.2
+twist_command:
+  lin_vel_x:
+  - -2.5
+  - 8.3
+  lin_vel_y:
+  - -1.0
+  - 1.0
+  ang_vel_z:
+  - -1.0
+  - 1.0
+  lin_vel_x_curriculum:
+  - -2.5
+  - 8.3
+policy_state:
+  stateful: true
+  input: the CURRENT one-step obs only (60 values, observations order above)
+  internal_history_size: 20
+  internal_history_layout: term_major_oldest_first
+  internal_history_backfill_first_frame: true
+  reset: 'call reset() on the TorchScript module at the start of every episode. Also
+    automatic: the batch size changes, or a row''s last_action slice is all zero (both
+    mjlab and the evaluator zero the last action on reset).'
+  internal_gait_clock:
+    freq_hz: 4.3
+    period_policy_steps: 11.627906976744187
+    what: (sin, cos)(2 pi k / period), k = policy calls since the episode reset; appended
+      inside final.pt as the last 2 values of every internal frame. The robot supplies
+      nothing extra.

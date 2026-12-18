@@ -1,0 +1,81 @@
+DHAV-Hy Robot Description License
+Copyright 2025-2035 xTerra Robotics. All rights reserved.
+
+This license governs the DHAV-Hy robot description: every file in this
+directory and its subdirectories, including the MJCF under xmls/, the STL
+meshes under meshes/, the URDF under urdf/, and the constants that accompany
+them (together, the "Robot Description").
+
+The Robot Description is NOT licensed under the Apache License, Version 2.0
+that covers the rest of this repository. It is derived from xTerra Robotics'
+CAD for commercial hardware and is made available only on the terms below.
+
+
+1. GRANT
+
+Subject to the conditions in section 2, xTerra Robotics grants you a
+worldwide, royalty-free, non-exclusive, non-transferable license to use,
+reproduce, modify and redistribute the Robot Description, in source or
+modified form, for either of the following purposes only:
+
+  (a) participating in Inter IIT Tech Meet 15.0, including training,
+      evaluating and submitting policies for the associated problem
+      statement; and
+
+  (b) non-commercial research and education, including publication of
+      research results that were obtained using the Robot Description.
+
+Redistribution under this grant is permitted only as part of a repository
+derived from this one, and only with this LICENSE file and the repository's
+NOTICE file included unmodified.
+
+
+2. RESERVED RIGHTS
+
+All rights not expressly granted in section 1 are reserved. Without limiting
+that, the following require prior written permission from xTerra Robotics:
+
+  (a) any commercial use, including use in or for a product or service,
+      internal commercial use, and use in commercial product development;
+
+  (b) manufacturing, fabricating or otherwise producing physical hardware
+      based on the Robot Description, in whole or in part;
+
+  (c) redistributing the Robot Description other than as permitted by
+      section 1, including standalone redistribution or inclusion in another
+      project; and
+
+  (d) use of xTerra Robotics' names, logos or trademarks, which this license
+      does not grant.
+
+This license grants no patent rights.
+
+
+3. ATTRIBUTION
+
+Publications and public materials describing work that used the Robot
+Description shall identify the robot as DHAV-Hy and credit xTerra Robotics.
+
+
+4. NO WARRANTY
+
+THE ROBOT DESCRIPTION IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO
+EVENT SHALL XTERRA ROBOTICS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE ROBOT DESCRIPTION OR ITS USE.
+
+The Robot Description is a simulation model. It approximates the physical
+robot and is not a specification of it.
+
+
+5. TERMINATION
+
+This license terminates automatically if you breach it. On termination you
+must cease use and distribution of the Robot Description, except that
+copies already distributed under section 1 by parties who remain in
+compliance are unaffected.
+
+
+For permissions beyond this license, contact xTerra Robotics.

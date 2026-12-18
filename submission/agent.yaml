@@ -1,0 +1,97 @@
+seed: 11
+num_steps_per_env: 24
+max_iterations: 800
+obs_groups:
+  actor: !!python/tuple
+  - actor
+  critic: !!python/tuple
+  - critic
+save_interval: 100
+experiment_name: mjlab/dhav1w/highspeed
+run_name: S9H3_height_trainscale
+logger: tensorboard
+wandb_project: mjlab
+wandb_tags: !!python/tuple []
+resume: true
+load_run: 2026-12-04_16-10-03_S9A2_droop_w3335_from_sub
+load_checkpoint: model_2200.pt
+clip_actions: 100.0
+upload_model: true
+class_name: OnPolicyRunner
+actor:
+  hidden_dims: !!python/tuple
+  - 512
+  - 512
+  - 256
+  - 128
+  activation: elu
+  obs_normalization: true
+  cnn_cfg: null
+  distribution_cfg:
+    class_name: GaussianDistribution
+    init_std: 0.2875
+    std_type: scalar
+    std_range: !!python/tuple
+    - 0.25
+    - 0.3
+    learn_std: false
+  rnn_type: null
+  rnn_hidden_dim: 256
+  rnn_num_layers: 1
+  class_name: xterra_loco.mjlab.rl.models:HistoryEstimatorModel
+  estimator_hidden_dims: !!python/tuple
+  - 256
+  - 128
+  latent_dim: 16
+  aux_target_dim: 12
+  history_length: 20
+  trunk_frames: 3
+  free_latent_dim: 16
+  conv_channels: !!python/tuple
+  - 64
+  - 64
+  conv_kernels: !!python/tuple
+  - 4
+  - 3
+  conv_strides: !!python/tuple
+  - 2
+  - 2
+critic:
+  hidden_dims: !!python/tuple
+  - 512
+  - 256
+  - 128
+  activation: elu
+  obs_normalization: true
+  cnn_cfg: null
+  distribution_cfg: null
+  rnn_type: null
+  rnn_hidden_dim: 256
+  rnn_num_layers: 1
+  class_name: MLPModel
+algorithm:
+  num_learning_epochs: 5
+  num_mini_batches: 8
+  learning_rate: 0.001
+  schedule: adaptive
+  gamma: 0.99
+  lam: 0.95
+  entropy_coef: 0.005
+  desired_kl: 0.01
+  max_grad_norm: 1.0
+  value_loss_coef: 1.0
+  use_clipped_value_loss: true
+  clip_param: 0.2
+  normalize_advantage_per_mini_batch: false
+  optimizer: adam
+  share_cnn_encoders: false
+  class_name: xterra_loco.mjlab.rl.models:XTerraPPO
+  estimator_loss_coef: 1.0
+  latent_recon_coef: 0.5
+  lcp_coef: 0.001
+  lcp_batch: 1024
+  symmetry_cfg:
+    data_augmentation_func: xterra_loco.mjlab.rl.models:mirror_dhav1w
+    use_data_augmentation: false
+    use_mirror_loss: true
+    mirror_loss_coeff: 0.5

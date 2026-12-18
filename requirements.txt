@@ -1,0 +1,43 @@
+# Package versions this repository was developed and tested against.
+#
+#   pip install -e .
+#   pip install -r requirements.txt
+#
+# These are the exact versions in our environment. They are a known-good set,
+# not a hard requirement: newer patch releases will usually be fine. If you hit
+# an import error or a behaviour difference you cannot explain, pin to these
+# first and see whether it goes away.
+#
+# Install torch from the PyTorch index for your CUDA version, not from here:
+#   https://pytorch.org/get-started/locally/
+# Ours is torch 2.15.0+cu132 (index https://download.pytorch.org/whl/cu132,
+# needs a driver with CUDA >= 13.2; on older drivers 2.14.1 from cu130/cu126).
+
+# --- simulation ---------------------------------------------------------
+# NOTE: our mujoco is a development build (3.10.1.devNNNNNNNNN) that is not on
+# PyPI. 3.10.0 is the matching public release and is what you should install.
+mujoco==3.10.0
+mujoco-warp==3.10.0.3
+warp-lang==1.19.0
+
+# --- training -----------------------------------------------------------
+mjlab==1.5.3
+rsl-rl-lib==5.4.0
+tensordict==0.15.5
+torch==2.15.0
+numpy==2.4.6
+scipy==1.18.1
+
+# --- tooling ------------------------------------------------------------
+tensorboard==2.21.0
+tyro==1.0.17
+PyYAML==6.0.3
+
+# --- evaluation / plotting ----------------------------------------------
+matplotlib==3.11.2
+imageio==2.38.1
+
+# --- optional -----------------------------------------------------------
+# multi-GPU launcher, only needed if you train distributed
+# torchrunx==0.3.4
+# Python 3.12.13 (pinned in .python-version)

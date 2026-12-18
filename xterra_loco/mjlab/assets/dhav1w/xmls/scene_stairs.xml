@@ -1,0 +1,150 @@
+<mujoco model="dhav1w_stairs_8cm">
+  <include file="dhav1w.xml"/>
+  <statistic center="0 0 0.2" extent="1.2"/>
+  <visual>
+    <headlight diffuse="0.6 0.6 0.6" ambient="0.3 0.3 0.3" specular="0 0 0"/>
+    <rgba haze="0.15 0.25 0.35 1"/>
+    <global azimuth="120" elevation="-20"/>
+  </visual>
+  <asset>
+    <texture type="skybox" builtin="gradient" rgb1="0.3 0.5 0.7" rgb2="0 0 0" width="512" height="3072"/>
+    <texture type="2d" name="groundplane" builtin="checker" mark="edge" rgb1="0.2 0.3 0.4" rgb2="0.1 0.2 0.3"
+             markrgb="0.8 0.8 0.8" width="300" height="300"/>
+    <material name="groundplane" texture="groundplane" texuniform="true" texrepeat="5 5" reflectance="0.2"/>
+    <material name="stair" rgba="0.45 0.45 0.5 1"/>
+  </asset>
+  <worldbody>
+    <light pos="0 0 3.5" dir="0 0 -1" directional="true"/>
+    <geom name="floor" type="plane" size="0 0 0.05" material="groundplane" contype="1" conaffinity="1"/>
+    <geom name="stair_1" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.0400" pos="1.1000 0 0.0400"/>
+    <geom name="stair_2" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.0800" pos="1.3000 0 0.0800"/>
+    <geom name="stair_3" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.1200" pos="1.5000 0 0.1200"/>
+    <geom name="stair_4" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.1600" pos="1.7000 0 0.1600"/>
+    <geom name="stair_5" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.2000" pos="1.9000 0 0.2000"/>
+    <geom name="stair_6" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.2400" pos="2.1000 0 0.2400"/>
+    <geom name="stair_7" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.2800" pos="2.3000 0 0.2800"/>
+    <geom name="stair_8" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.3200" pos="2.5000 0 0.3200"/>
+    <geom name="stair_9" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.3600" pos="2.7000 0 0.3600"/>
+    <geom name="stair_10" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.4000" pos="2.9000 0 0.4000"/>
+    <geom name="stair_11" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.4400" pos="3.1000 0 0.4400"/>
+    <geom name="stair_12" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.4800" pos="3.3000 0 0.4800"/>
+    <geom name="stair_13" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.5200" pos="3.5000 0 0.5200"/>
+    <geom name="stair_14" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.5600" pos="3.7000 0 0.5600"/>
+    <geom name="stair_15" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.6000" pos="3.9000 0 0.6000"/>
+    <geom name="stair_16" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.6400" pos="4.1000 0 0.6400"/>
+    <geom name="stair_17" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.6800" pos="4.3000 0 0.6800"/>
+    <geom name="stair_18" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.7200" pos="4.5000 0 0.7200"/>
+    <geom name="stair_19" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.7600" pos="4.7000 0 0.7600"/>
+    <geom name="stair_20" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.8000" pos="4.9000 0 0.8000"/>
+    <geom name="stair_21" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.8400" pos="5.1000 0 0.8400"/>
+    <geom name="stair_22" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.8800" pos="5.3000 0 0.8800"/>
+    <geom name="stair_23" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.9200" pos="5.5000 0 0.9200"/>
+    <geom name="stair_24" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 0.9600" pos="5.7000 0 0.9600"/>
+    <geom name="stair_25" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.0000" pos="5.9000 0 1.0000"/>
+    <geom name="stair_26" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.0400" pos="6.1000 0 1.0400"/>
+    <geom name="stair_27" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.0800" pos="6.3000 0 1.0800"/>
+    <geom name="stair_28" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.1200" pos="6.5000 0 1.1200"/>
+    <geom name="stair_29" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.1600" pos="6.7000 0 1.1600"/>
+    <geom name="stair_30" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.2000" pos="6.9000 0 1.2000"/>
+    <geom name="stair_31" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.2400" pos="7.1000 0 1.2400"/>
+    <geom name="stair_32" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.2800" pos="7.3000 0 1.2800"/>
+    <geom name="stair_33" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.3200" pos="7.5000 0 1.3200"/>
+    <geom name="stair_34" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.3600" pos="7.7000 0 1.3600"/>
+    <geom name="stair_35" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.4000" pos="7.9000 0 1.4000"/>
+    <geom name="stair_36" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.4400" pos="8.1000 0 1.4400"/>
+    <geom name="stair_37" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.4800" pos="8.3000 0 1.4800"/>
+    <geom name="stair_38" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.5200" pos="8.5000 0 1.5200"/>
+    <geom name="stair_39" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.5600" pos="8.7000 0 1.5600"/>
+    <geom name="stair_40" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.6000" pos="8.9000 0 1.6000"/>
+    <geom name="stair_41" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.6400" pos="9.1000 0 1.6400"/>
+    <geom name="stair_42" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.6800" pos="9.3000 0 1.6800"/>
+    <geom name="stair_43" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.7200" pos="9.5000 0 1.7200"/>
+    <geom name="stair_44" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.7600" pos="9.7000 0 1.7600"/>
+    <geom name="stair_45" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.8000" pos="9.9000 0 1.8000"/>
+    <geom name="stair_46" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.8400" pos="10.1000 0 1.8400"/>
+    <geom name="stair_47" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.8800" pos="10.3000 0 1.8800"/>
+    <geom name="stair_48" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.9200" pos="10.5000 0 1.9200"/>
+    <geom name="stair_49" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 1.9600" pos="10.7000 0 1.9600"/>
+    <geom name="stair_50" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.0000" pos="10.9000 0 2.0000"/>
+    <geom name="stair_51" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.0400" pos="11.1000 0 2.0400"/>
+    <geom name="stair_52" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.0800" pos="11.3000 0 2.0800"/>
+    <geom name="stair_53" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.1200" pos="11.5000 0 2.1200"/>
+    <geom name="stair_54" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.1600" pos="11.7000 0 2.1600"/>
+    <geom name="stair_55" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.2000" pos="11.9000 0 2.2000"/>
+    <geom name="stair_56" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.2400" pos="12.1000 0 2.2400"/>
+    <geom name="stair_57" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.2800" pos="12.3000 0 2.2800"/>
+    <geom name="stair_58" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.3200" pos="12.5000 0 2.3200"/>
+    <geom name="stair_59" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.3600" pos="12.7000 0 2.3600"/>
+    <geom name="stair_60" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.4000" pos="12.9000 0 2.4000"/>
+    <geom name="stair_61" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.4400" pos="13.1000 0 2.4400"/>
+    <geom name="stair_62" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.4800" pos="13.3000 0 2.4800"/>
+    <geom name="stair_63" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.5200" pos="13.5000 0 2.5200"/>
+    <geom name="stair_64" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.1000 1.0000 2.5600" pos="13.7000 0 2.5600"/>
+    <geom name="stair_landing" type="box" material="stair" contype="1" conaffinity="1"
+          size="0.5000 1.0000 2.5600" pos="14.3000 0 2.5600"/>
+  </worldbody>
+</mujoco>
